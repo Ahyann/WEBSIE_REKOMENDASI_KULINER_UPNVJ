@@ -1,0 +1,237 @@
+*{
+    margin: 0;                  /* Menghapus margin default browser dari semua elemen */
+    padding: 0;
+    box-sizing: border-box;     /* width sudah menghitung padding dan border */
+    text-decoration: none;      /* agar tidak terlihat garis bawah */
+    border: none;
+    font-family:'Poppins', sans-serif;
+}
+
+header {
+    position: fixed;
+    top: 0;                   /* penting */
+    left: 0;
+    right: 0;
+    display: flex;
+    background-color: rgb(239, 239, 239);
+    width: 100%;
+    z-index: 10;
+    justify-content: space-between;
+    padding-inline: 60px;
+    padding-block: 10px;
+}
+
+
+.link {
+    display: flex;
+    color: rgb(0, 0, 0);
+    line-height: 1.3;
+    gap: 20px;                  /* jarak antara elemen <a> */
+    align-items: center;
+}
+
+.link a {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.judul {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: rgb(0, 0, 0) !important;
+    font-size: 1rem;
+    font-weight: 1000;
+    line-height: 1.3;
+}
+
+.logo {
+    display: flex;
+    align-items: center; /* sejajarkan vertikal */
+    gap: 10px;  
+}
+
+.logo img {
+    height: 50px;
+    width: auto;
+}
+
+.Banner_1 {
+    margin-top: 80px; 
+    padding: 0 20px;        /* inilah padding kanan–kiri banner */
+}
+
+.Banner1-wrapper {
+    width: 100%;
+    height: 450px;
+
+    padding: 40px 60px;      /* padding atas–bawah 40px, kanan–kiri 60px */
+    border-radius: 20px;     /* sudut melengkung */
+
+    background-image: url("IMG/banner.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* vertikal */
+    align-items: flex-start; /* horizontal kiri */
+}
+
+.Banner1-wrapper h1 {
+    font-size: 60px;
+    font-weight: 100%;
+}
+
+.Banner1-wrapper h2 {
+    font-size: 30px;
+    font-weight: 100%;
+}
+
+.Rekomendasi {
+    padding: 60px;
+}
+
+.Rekomendasi h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.card-container {
+    display: flex;
+    gap: 25px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+/* Card */
+.card {
+    width: 23%;
+    background-color: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+    transition: transform .2s ease-in-out;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Gambar */
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* Isi Card */
+.card-content {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 130px;
+}
+
+.card-content h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.card-content p {
+    font-size: 14px;
+    color: gray;
+    margin-bottom: 10px;
+}
+
+.text-group {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+/* Info bar (jarak + harga) */
+.info {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    color: #444;
+}
+
+.info i {
+    color: rgb(31, 115, 0);
+    margin-right: 3px;
+}
+
+.dot {
+    font-weight: bold;
+    opacity: 0.6;
+}
+
+.location-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Garis bawah (hidden by default) */
+.location-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 0%;
+    height: 1px;
+    background: currentColor;
+}
+
+
+/* Hover → underline muncul + ikon dan teks memudar */
+.location-link:hover {
+    opacity: 0.8; /* Atur sesuai selera (0.5–0.8 bagus) */
+}
+
+/* Hover → garis langsung full */
+.location-link:hover::after {
+    width: 100%;
+}
+
+
+
+.Contact {
+    background-color: darkslategrey;
+    text-align: center;
+    margin-top: 30px;
+    padding: 50px;
+}
+
+.social-icons {
+    color: white;
+    font-size: 2rem;
+}
+
+.social-icons a {
+    color: white;
+}
+
+.social-icons a:visited {
+    color: white;
+}
+
+.social-icons a:hover {
+    color: lightgray;
+}
+
+.Contact h2 {
+    color: white;
+    margin-top: 20px;
+}
